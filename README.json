@@ -19,7 +19,7 @@
             "open_issues": 331,
             "owner": "Data-Centric-AI-Community",
             "repo": "fg-data-profiling",
-            "stars": 13762,
+            "stars": 13763,
             "topics": [
               "big-data-analytics",
               "data-analysis",
@@ -61,7 +61,7 @@
             "open_issues": 59,
             "owner": "fivetran",
             "repo": "great_expectations",
-            "stars": 11952,
+            "stars": 11955,
             "topics": [
               "cleandata",
               "data-engineering",
@@ -103,7 +103,7 @@
             "open_issues": 89,
             "owner": "lux-org",
             "repo": "lux",
-            "stars": 5377,
+            "stars": 5376,
             "topics": [
               "data-science",
               "exploratory-data-analysis",
@@ -132,7 +132,7 @@
             "open_issues": 73,
             "owner": "man-group",
             "repo": "dtale",
-            "stars": 5263,
+            "stars": 5264,
             "topics": [
               "data-analysis",
               "data-science",
@@ -243,7 +243,7 @@
             "open_issues": 167,
             "owner": "sfu-db",
             "repo": "dataprep",
-            "stars": 2274,
+            "stars": 2273,
             "topics": [
               "apis",
               "apiwrapper",
@@ -309,10 +309,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-17T19:03:48Z",
-            "open_issues": 86,
+            "open_issues": 87,
             "owner": "capitalone",
             "repo": "DataProfiler",
-            "stars": 1600,
+            "stars": 1601,
             "topics": [
               "avro",
               "csv",
@@ -423,7 +423,7 @@
             "open_issues": 63,
             "owner": "Data-Centric-AI-Community",
             "repo": "fg-data-synthetic",
-            "stars": 1662,
+            "stars": 1660,
             "topics": [
               "datageneration",
               "datagenerator",
@@ -567,11 +567,11 @@
             "id": 192640529,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T16:34:12Z",
+            "last_commit": "2026-11-28T02:44:09Z",
             "open_issues": 991,
             "owner": "HumanSignal",
             "repo": "label-studio",
-            "stars": 28777,
+            "stars": 28781,
             "topics": [
               "annotation",
               "annotation-tool",
@@ -613,7 +613,7 @@
             "open_issues": 451,
             "owner": "HumanSignal",
             "repo": "labelImg",
-            "stars": 25017,
+            "stars": 25016,
             "topics": [
               "annotations",
               "deep-learning",
@@ -640,8 +640,8 @@
             "id": 58374888,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T17:03:44Z",
-            "open_issues": 97,
+            "last_commit": "2026-11-28T10:19:31Z",
+            "open_issues": 98,
             "owner": "wkentaro",
             "repo": "labelme",
             "stars": 16348,
@@ -671,8 +671,8 @@
             "id": 1080303945,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T17:41:24Z",
-            "open_issues": 67,
+            "last_commit": "2026-11-28T12:50:57Z",
+            "open_issues": 66,
             "owner": "lightly-ai",
             "repo": "lightly-studio",
             "stars": 913,
@@ -792,7 +792,7 @@
             "open_issues": 22,
             "owner": "OpenDCAI",
             "repo": "DataFlow",
-            "stars": 8693,
+            "stars": 8692,
             "topics": [
               "data",
               "data-agent",
@@ -872,46 +872,6 @@
       "title": "🛠️ Data Preparation"
     },
     {
-      "description": "Here you may find a list of hands-on tutorials and other materials we use on our Medium blogs here: Tutorials and Resources.",
-      "items": [
-        {
-          "node_type": "item",
-          "title": "WFGY 16 Problem Map",
-          "description": "Data and pipeline centric failure map for LLM and production RAG systems, providing a compact vocabulary and practical repair steps for sixteen common issues in retrieval, chunking, embeddings, vector stores, evaluation, and infra.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "WFGY is heading toward WFGY 5.0 Polaris Protocol, a major open-source release for AI reasoning, RAG, agents, and real-world workflows. Includes Problem Map, Global Debug Card, WFGY 4.0, and the CFV Easter Egg.",
-            "homepage": "https://github.com/onestardao/WFGY",
-            "id": 996124831,
-            "language": "Jupyter Notebook",
-            "license": "NOASSERTION",
-            "last_commit": "2026-11-27T16:20:24Z",
-            "open_issues": 14,
-            "owner": "onestardao",
-            "repo": "WFGY",
-            "stars": 1804,
-            "topics": [
-              "ai-agents",
-              "alignment",
-              "debugging",
-              "evaluation",
-              "graphrag",
-              "hallucination",
-              "information-retrieval",
-              "knowledge-graph",
-              "llm",
-              "rag",
-              "reasoning",
-              "retrieval-augmented-generation"
-            ]
-          },
-          "first_seen": "2026-08-28T20:17:54.133Z"
-        }
-      ],
-      "title": "📚 Tutorials and Resources"
-    },
-    {
       "description": null,
       "items": [
         {
@@ -948,7 +908,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T18:20:41.527Z",
+    "last_updated": "2026-11-28T17:04:22.509Z",
     "original_repository_info": {
       "archived": false,
       "description": "Open-Source Software, Tutorials, and Research on Data-Centric AI 🤖",
