@@ -19,7 +19,7 @@
             "open_issues": 332,
             "owner": "Data-Centric-AI-Community",
             "repo": "fg-data-profiling",
-            "stars": 13765,
+            "stars": 13768,
             "topics": [
               "big-data-analytics",
               "data-analysis",
@@ -58,10 +58,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-17T09:02:44Z",
-            "open_issues": 59,
+            "open_issues": 61,
             "owner": "fivetran",
             "repo": "great_expectations",
-            "stars": 11959,
+            "stars": 11964,
             "topics": [
               "cleandata",
               "data-engineering",
@@ -103,7 +103,7 @@
             "open_issues": 89,
             "owner": "lux-org",
             "repo": "lux",
-            "stars": 5375,
+            "stars": 5377,
             "topics": [
               "data-science",
               "exploratory-data-analysis",
@@ -168,7 +168,7 @@
             "open_issues": 42,
             "owner": "fbdesignpro",
             "repo": "sweetviz",
-            "stars": 3133,
+            "stars": 3132,
             "topics": [
               "data-analysis",
               "data-exploration",
@@ -278,7 +278,7 @@
             "open_issues": 3,
             "owner": "AutoViML",
             "repo": "AutoViz",
-            "stars": 1907,
+            "stars": 1908,
             "topics": [
               "auto-sklearn",
               "automated-machine-learning",
@@ -360,7 +360,7 @@
             "open_issues": 152,
             "owner": "sdv-dev",
             "repo": "SDV",
-            "stars": 3613,
+            "stars": 3615,
             "topics": [
               "data-generation",
               "deep-learning",
@@ -397,7 +397,7 @@
             "open_issues": 46,
             "owner": "jmschrei",
             "repo": "pomegranate",
-            "stars": 3545,
+            "stars": 3546,
             "topics": [
               "machine-learning",
               "probabilistic-graphical-models",
@@ -567,11 +567,11 @@
             "id": 192640529,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T21:28:16Z",
-            "open_issues": 993,
+            "last_commit": "2026-12-02T03:54:57Z",
+            "open_issues": 987,
             "owner": "HumanSignal",
             "repo": "label-studio",
-            "stars": 28794,
+            "stars": 28805,
             "topics": [
               "annotation",
               "annotation-tool",
@@ -613,7 +613,7 @@
             "open_issues": 451,
             "owner": "HumanSignal",
             "repo": "labelImg",
-            "stars": 25015,
+            "stars": 25016,
             "topics": [
               "annotations",
               "deep-learning",
@@ -640,11 +640,11 @@
             "id": 58374888,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T11:51:00Z",
-            "open_issues": 90,
+            "last_commit": "2026-12-01T15:25:56Z",
+            "open_issues": 93,
             "owner": "wkentaro",
             "repo": "labelme",
-            "stars": 16349,
+            "stars": 16354,
             "topics": [
               "annotations",
               "classification",
@@ -671,8 +671,8 @@
             "id": 1080303945,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T20:20:00Z",
-            "open_issues": 66,
+            "last_commit": "2026-12-01T23:55:51Z",
+            "open_issues": 60,
             "owner": "lightly-ai",
             "repo": "lightly-studio",
             "stars": 913,
@@ -792,7 +792,7 @@
             "open_issues": 22,
             "owner": "OpenDCAI",
             "repo": "DataFlow",
-            "stars": 8693,
+            "stars": 8699,
             "topics": [
               "data",
               "data-agent",
@@ -908,7 +908,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T21:34:51.713Z",
+    "last_updated": "2026-12-02T05:59:43.313Z",
     "original_repository_info": {
       "archived": false,
       "description": "Open-Source Software, Tutorials, and Research on Data-Centric AI 🤖",
