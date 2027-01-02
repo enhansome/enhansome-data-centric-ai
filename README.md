@@ -2,7 +2,7 @@
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge\&logo=medium\&logoColor=white)](https://medium.com/data-centric-ai-community)
 [![Youtube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)](https://www.youtube.com/@datacentricai)
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Maintenance](https://img.shields.io/badge/Maintained%3F-YES-green.svg)](https://github.com/EthicalML/awesome-production-machine-learning/graphs/commit-activity) ⭐ 21,208 | 🐛 46 | 📅 2027-01-01
+[![Maintenance](https://img.shields.io/badge/Maintained%3F-YES-green.svg)](https://github.com/EthicalML/awesome-production-machine-learning/graphs/commit-activity) ⭐ 21,210 | 🐛 47 | 📅 2027-01-01
 ![GitHub](https://img.shields.io/badge/Languages-MULTI-blue.svg)
 ![GitHub](https://img.shields.io/badge/License-MIT-lightgrey.svg)
 [![GitHub](https://img.shields.io/twitter/follow/ydata_ai.svg?label=Follow)](https://twitter.com/YData_ai/)
@@ -18,10 +18,10 @@ We do value open collaboration and knowledge sharing, so we recommend not to lim
 ## 📊 Data Profiling
 
 * [YData Profiling](https://github.com/ydataai/ydata-profiling) ⭐ 13,783 | 🐛 337 | 🌐 Python | 📅 2026-11-16 - YData Profiling supports both Pandas and Spark DataFrames, providing a fast and straightforward visual  data understanding.
-* [Great Expectations](https://github.com/great-expectations/great_expectations) ⭐ 12,014 | 🐛 79 | 🌐 Python | 📅 2026-12-23 - Great Expectations helps data teams eliminate pipeline debt, through data testing, documentation, and profiling.
-* [Lux](https://github.com/lux-org/lux) ⭐ 5,391 | 🐛 89 | 🌐 Python | 📅 2024-03-20 - Lux is a Python library that facilitates fast and easy data exploration by automating the visualization and data analysis process.
-* [D-Tale](https://github.com/man-group/dtale) ⭐ 5,380 | 🐛 57 | 🌐 TypeScript | 📅 2026-12-31 - Is an open-source python auto-visualization library that brings you an easy way to view & analyze Pandas data structures. It integrates seamlessly with ipython notebooks & python/ipython terminals.
-* [SweetViz](https://github.com/fbdesignpro/sweetviz) ⭐ 3,138 | 🐛 44 | 🌐 Python | 📅 2026-04-11 - SweetViz is an open-source Python library that generates beautiful, high-density visualizations to kickstart EDA (Exploratory Data Analysis) with just two lines of code.
+* [Great Expectations](https://github.com/great-expectations/great_expectations) ⭐ 12,015 | 🐛 79 | 🌐 Python | 📅 2026-12-23 - Great Expectations helps data teams eliminate pipeline debt, through data testing, documentation, and profiling.
+* [Lux](https://github.com/lux-org/lux) ⭐ 5,389 | 🐛 89 | 🌐 Python | 📅 2024-03-20 - Lux is a Python library that facilitates fast and easy data exploration by automating the visualization and data analysis process.
+* [D-Tale](https://github.com/man-group/dtale) ⭐ 5,389 | 🐛 50 | 🌐 TypeScript | 📅 2027-01-02 - Is an open-source python auto-visualization library that brings you an easy way to view & analyze Pandas data structures. It integrates seamlessly with ipython notebooks & python/ipython terminals.
+* [SweetViz](https://github.com/fbdesignpro/sweetviz) ⭐ 3,139 | 🐛 44 | 🌐 Python | 📅 2026-04-11 - SweetViz is an open-source Python library that generates beautiful, high-density visualizations to kickstart EDA (Exploratory Data Analysis) with just two lines of code.
 * [whylogs](https://github.com/whylabs/whylogs) ⭐ 2,844 | 🐛 4 | 🌐 Jupyter Notebook | 📅 2025-01-10 - whylogs is the open source standard for data logging. It uses data profiling techniques to create *whylogs profiles*, which can be used as logs to enable monitoring and observability for data pipelines and ML models
 * [DataPrep.EDA](https://github.com/sfu-db/dataprep) ⭐ 2,278 | 🐛 167 | 🌐 Python | 📅 2024-06-27 - DataPrep.EDA  is an EDA (Exploratory Data Analysis) tool in Python that allows you to understand a Pandas/Dask DataFrame with a few lines of code in seconds.
 * [AutoViz](https://github.com/AutoViML/AutoViz) ⭐ 1,906 | 🐛 4 | 🌐 Python | 📅 2024-06-10 - Automatically Visualize any dataset, any size with a single line of code.
@@ -40,17 +40,17 @@ We do value open collaboration and knowledge sharing, so we recommend not to lim
 
 ## 🏷 Data Labelling
 
-* [LabelStudio](https://github.com/heartexlabs/label-studio) ⭐ 28,956 | 🐛 1,029 | 🌐 TypeScript | 📅 2027-01-01 - Label Studio is an open-source data labeling tool. It lets you label data types like audio, text, images, videos, and time series with a simple and straightforward UI and export to various model formats.
+* [LabelStudio](https://github.com/heartexlabs/label-studio) ⭐ 28,959 | 🐛 1,029 | 🌐 TypeScript | 📅 2027-01-01 - Label Studio is an open-source data labeling tool. It lets you label data types like audio, text, images, videos, and time series with a simple and straightforward UI and export to various model formats.
 * [LabelImg](https://github.com/tzutalin/labelImg) ⚠️ Archived - LabelImg is a graphical image annotation tool. It is written in Python and uses Qt for its graphical interface.
-* [LabelMe](https://github.com/wkentaro/labelme) ⭐ 16,387 | 🐛 108 | 🌐 Python | 📅 2026-12-29 - LabelMe is an image polygonal annotation tool that uses Python and Qt.
-* [LightlyStudio](https://github.com/lightly-ai/lightly-studio) ⭐ 919 | 🐛 46 | 🌐 Python | 📅 2026-12-31 - LightlyStudio is an open source tool for curating, annotating, and managing vision datasets (images and videos). It supports embedding-based auto-selection, annotation, and auto-labeling for bounding boxes, segmentation, and captions.
+* [LabelMe](https://github.com/wkentaro/labelme) ⭐ 16,388 | 🐛 108 | 🌐 Python | 📅 2026-12-29 - LabelMe is an image polygonal annotation tool that uses Python and Qt.
+* [LightlyStudio](https://github.com/lightly-ai/lightly-studio) ⭐ 919 | 🐛 50 | 🌐 Python | 📅 2027-01-02 - LightlyStudio is an open source tool for curating, annotating, and managing vision datasets (images and videos). It supports embedding-based auto-selection, annotation, and auto-labeling for bounding boxes, segmentation, and captions.
 * [Awesome Open Source Data Annotation & Labeling Tools](https://github.com/zenml-io/awesome-open-data-annotation) ⭐ 737 | 🐛 3 | 📅 2026-12-19 - A list of the open-source tools available (sorted by task type) for anyone who wants to label data. Only actively maintained tools are listed.
 * [TagAnamoly](https://github.com/Microsoft/TagAnomaly) ⚠️ Archived - Anomaly detection labeling tool, specifically for multiple time series (one time series per category).
 * [EchoML](https://github.com/ritazh/EchoML) ⭐ 119 | 🐛 17 | 🌐 JavaScript | 📅 2020-04-05 - Play, visualize and annotate your audio files
 
 ## 🛠️ Data Preparation
 
-* [DataFlow](https://github.com/OpenDCAI/DataFlow) ⭐ 8,688 | 🐛 18 | 🌐 Python | 📅 2026-12-31 - LLM-ready data preparation system for turning raw PDFs, conversations, code, and databases into SFT, QA, and RAG-ready datasets.
+* [DataFlow](https://github.com/OpenDCAI/DataFlow) ⭐ 8,687 | 🐛 18 | 🌐 Python | 📅 2026-12-31 - LLM-ready data preparation system for turning raw PDFs, conversations, code, and databases into SFT, QA, and RAG-ready datasets.
 * [DataFix](https://github.com/AI-sandbox/DataFix) ⭐ 10 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2024-02-01 - DataFix is a Python tool for detecting and correcting distribution shifts between a reference and a query dataset. It detects shifts, localizes the specific features responsible for the shift, and corrects them efficiently.
 * [dtflow](https://github.com/KenyonY/dtflow) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2026-10-09 - Terminal browser and CLI toolbox for LLM training data: inspect SFT/DPO/agent JSONL as conversations, filter with Python expressions, dedupe, convert between formats and export to training frameworks.
 
@@ -64,7 +64,7 @@ Here you may find a list of hands-on tutorials and other materials we use on our
 
 ## 🎓 Courses
 
-* [MIT Introduction to Data-Centric AI](https://dcai.csail.mit.edu/) - This class covers algorithms to find and fix common issues in ML data and to construct better datasets, concentrating on data used in supervised learning tasks like classification. All material taught in this course is highly practical, focused on impactful aspects of real-world ML applications, rather than mathematical details of how particular models work. You can take this course to learn practical techniques not covered in most ML classes, which will help mitigate the “garbage in, garbage out” problem that plagues many real-world ML applications. [Website](https://dcai.csail.mit.edu/) | [Lecture Videos](https://www.youtube.com/watch?v=ayzOzZGHZy4\&list=PLnSYPjg2dHQKdig0vVbN-ZnEU0yNJ1mo5) | [Lab Assignments](https://github.com/dcai-course/dcai-lab) ⭐ 490 | 🐛 4 | 🌐 Jupyter Notebook | 📅 2025-02-24
+* [MIT Introduction to Data-Centric AI](https://dcai.csail.mit.edu/) - This class covers algorithms to find and fix common issues in ML data and to construct better datasets, concentrating on data used in supervised learning tasks like classification. All material taught in this course is highly practical, focused on impactful aspects of real-world ML applications, rather than mathematical details of how particular models work. You can take this course to learn practical techniques not covered in most ML classes, which will help mitigate the “garbage in, garbage out” problem that plagues many real-world ML applications. [Website](https://dcai.csail.mit.edu/) | [Lecture Videos](https://www.youtube.com/watch?v=ayzOzZGHZy4\&list=PLnSYPjg2dHQKdig0vVbN-ZnEU0yNJ1mo5) | [Lab Assignments](https://github.com/dcai-course/dcai-lab) ⭐ 491 | 🐛 4 | 🌐 Jupyter Notebook | 📅 2025-02-24
 
 ## 👾 An Open Invitation
 
@@ -78,4 +78,4 @@ If you found these resources useful, please feel free to check out our [Discord 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._

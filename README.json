@@ -61,7 +61,7 @@
             "open_issues": 79,
             "owner": "fivetran",
             "repo": "great_expectations",
-            "stars": 12014,
+            "stars": 12015,
             "topics": [
               "cleandata",
               "data-engineering",
@@ -103,7 +103,7 @@
             "open_issues": 89,
             "owner": "lux-org",
             "repo": "lux",
-            "stars": 5391,
+            "stars": 5389,
             "topics": [
               "data-science",
               "exploratory-data-analysis",
@@ -128,11 +128,11 @@
             "id": 196968829,
             "language": "TypeScript",
             "license": "LGPL-2.1",
-            "last_commit": "2026-12-31T19:09:31Z",
-            "open_issues": 57,
+            "last_commit": "2027-01-02T14:36:03Z",
+            "open_issues": 50,
             "owner": "man-group",
             "repo": "dtale",
-            "stars": 5380,
+            "stars": 5389,
             "topics": [
               "data-analysis",
               "data-science",
@@ -168,7 +168,7 @@
             "open_issues": 44,
             "owner": "fbdesignpro",
             "repo": "sweetviz",
-            "stars": 3138,
+            "stars": 3139,
             "topics": [
               "data-analysis",
               "data-exploration",
@@ -571,7 +571,7 @@
             "open_issues": 1029,
             "owner": "HumanSignal",
             "repo": "label-studio",
-            "stars": 28956,
+            "stars": 28959,
             "topics": [
               "annotation",
               "annotation-tool",
@@ -613,7 +613,7 @@
             "open_issues": 451,
             "owner": "HumanSignal",
             "repo": "labelImg",
-            "stars": 25001,
+            "stars": 24996,
             "topics": [
               "annotations",
               "deep-learning",
@@ -644,7 +644,7 @@
             "open_issues": 108,
             "owner": "wkentaro",
             "repo": "labelme",
-            "stars": 16387,
+            "stars": 16388,
             "topics": [
               "annotations",
               "classification",
@@ -671,8 +671,8 @@
             "id": 1080303945,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-31T14:15:06Z",
-            "open_issues": 46,
+            "last_commit": "2027-01-02T14:50:56Z",
+            "open_issues": 50,
             "owner": "lightly-ai",
             "repo": "lightly-studio",
             "stars": 919,
@@ -792,7 +792,7 @@
             "open_issues": 18,
             "owner": "OpenDCAI",
             "repo": "DataFlow",
-            "stars": 8688,
+            "stars": 8687,
             "topics": [
               "data",
               "data-agent",
@@ -890,7 +890,7 @@
             "open_issues": 4,
             "owner": "dcai-course",
             "repo": "dcai-lab",
-            "stars": 490,
+            "stars": 491,
             "topics": [
               "course",
               "data-centric-ai",
@@ -908,7 +908,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2027-01-01T16:53:41.061Z",
+    "last_updated": "2027-01-02T15:38:25.788Z",
     "original_repository_info": {
       "archived": false,
       "description": "Open-Source Software, Tutorials, and Research on Data-Centric AI 🤖",
